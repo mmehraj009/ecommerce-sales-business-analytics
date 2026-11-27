@@ -220,6 +220,49 @@ The dashboard will open in your browser.
 - Delivery performance excludes orders with missing delivery dates.
 - Correlation between delivery delays and customer reviews does not establish causation.
 
+## 📸 Dashboard Screenshots
+
+Explore the interactive dashboard and its analytical modules.
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/dashboard_overview.png)
+
+### 2. Sales Performance
+![Sales Performance](screenshots/sales_performance.png)
+
+### 3. Monthly Orders and Freight
+![Monthly Orders and Freight](screenshots/monthly_orders_and_freight.png)
+
+### 4. Product Category Performance
+![Product Category Performance](screenshots/product_category_performance.png)
+
+### 5. Category Performance Details
+![Category Performance Details](screenshots/category_performance_details.png)
+
+### 6. Customer Analytics
+![Customer Analytics](screenshots/customer_analytics.png)
+
+### 7. Customer Satisfaction Analysis
+![Customer Satisfaction Analysis](screenshots/customer_satisfation_analysis.png)
+
+### 8. Payment Analytics
+![Payment Analytics](screenshots/payment_analytics.png)
+
+### 9. Delivery Performance
+![Delivery Performance](screenshots/delivery_performance.png)
+
+### 10. Seller Performance
+![Seller Performance](screenshots/seller_performance.png)
+
+### 11. Geographic Analysis
+![Geographic Analysis](screenshots/geographic_analysis.png)
+
+### 12. Business Insights
+![Business Insights](screenshots/business_insights.png)
+
+### 13. Filtered Data Export
+![Filtered Data Export](screenshots/filtered_data_export.png)
+
 ## 👨‍💻 Author
 
 **Meftahul Mehraj Mahin**
